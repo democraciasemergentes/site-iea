@@ -3,14 +3,15 @@ project:
   output-dir: _site
   render:
     - "*.qmd"          # inclui subpastas; deixa de fora README.md e LEIA-ME
-
+  resources:
+    - CNAME
 website:
   title: "Democracias de mercado emergente"
   description: >-
     Grupo de Pesquisa do Instituto de Estudos Avançados da USP dedicado à
     Economia Política Internacional, às Variedades de Democracia e à
     Descarbonização.
-  site-url: https://epi-democracia.iea.usp.br
+  site-url: "https://democraciasdemercadoemergente.com"
   favicon: images/favicon.png
 
   navbar:
