@@ -1,0 +1,35 @@
+---
+title: 'Cenários para 2027: Mecanismos que Explicam seus Resultados e Condicionam seus Desdobramentos Econômicos, Políticos e Institucionais'
+date: 2026-11-12
+description: 'Com Maria Tereza Aina Sadek, Sergio Vale e Vinícius Rodrigues Vieira.'
+categories: ['Democracia', 'Economia política']
+image: 'https://img.youtube.com/vi/QPbZZUU2ac8/hqdefault.jpg'
+horario: '9h às 12h'
+participantes: 'Maria Tereza Aina Sadek, Sergio Vale e Vinícius Rodrigues Vieira'
+video: 'https://www.youtube.com/watch?v=QPbZZUU2ac8'
+pagina-iea: 'https://www.iea.usp.br/eventos/cenarios-2027'
+title-block-banner: false
+language:
+  title-block-published: 'Realizado em'
+css: ../../eventos.css
+---
+
+{{< video https://www.youtube.com/embed/QPbZZUU2ac8 >}}
+
+```{=html}
+<dl class="evento-ficha">
+<dt>Quando</dt><dd>12/11/2026, 9h às 12h</dd>
+<dt>Onde</dt><dd>Instituto de Estudos Avançados da USP</dd>
+<dt>Abertura</dt><dd>Lourdes Sola (FFLCH-USP e IEA-USP)</dd>
+<dt>Exposição</dt><dd>Maria Tereza Aina Sadek (FFLCH-USP e IEA-USP)<br>Sergio Vale (MB Associados)<br>Vinícius Rodrigues Vieira (FGV e IEA-USP)</dd>
+<dt>Moderação</dt><dd>Elizabeth Balbachevsky (FFLCH-USP e IEA-USP)</dd>
+</dl>
+```
+
+```{=html}
+<p class="evento-acoes">
+<a class="btn-evento" href="https://www.iea.usp.br/eventos/cenarios-2027">Página do evento no IEA</a>
+<a class="btn-evento secundario" href="https://www.youtube.com/watch?v=QPbZZUU2ac8">Assistir no YouTube</a>
+<a class="btn-evento secundario" href="../">Todos os seminários</a>
+</p>
+```

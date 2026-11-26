@@ -116,7 +116,9 @@ for (i in seq_len(nrow(iea))) {
     '```{=html}',
     '<p class="evento-acoes">',
     sprintf('<a class="btn-evento" href="%s">Página do evento no IEA</a>', e$url_iea),
-    sprintf('<a class="btn-evento secundario" href="%s">Assistir no YouTube</a>', e$url_video),
+    # sem vídeo ainda (url_video vazia): o botão do YouTube não aparece
+    if (nzchar(e$url_video))
+      sprintf('<a class="btn-evento secundario" href="%s">Assistir no YouTube</a>', e$url_video),
     '<a class="btn-evento secundario" href="../">Todos os seminários</a>',
     '</p>',
     '```'
